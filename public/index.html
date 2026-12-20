@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1">
+<title>PorsiRukun — Katering warga Penggilingan</title>
+<link rel=stylesheet href=style.css>
+<header><div class="wrap bar">
+<a href="#" class=logo><svg width="42" height="42" viewBox="0 0 44 44" fill="#e95526"><path d="M2 21h40Q40 34 26 37h-8Q5 34 2 21M14 38h16v3H14"/><path d="M22 18Q12 9 22 1Q32 9 22 18M18 18Q6 19 5 7Q17 7 18 18M26 18Q38 19 39 7Q27 7 26 18" fill="#115443"/></svg>PorsiRukun</a>
+<nav><button onclick="resetAll();jump()">Jelajahi menu</button><button onclick="favorites()">Favorit <span id=fnum></span></button><button onclick="help()">Cara pakai</button></nav>
+<button class=primary onclick="plan()"><i data-icon=bag></i> Rencanaku <b id=count>0</b></button></div></header>
+<section><div class=wrap><div class=tag><i data-icon=pin></i> Penggilingan, Jakarta Timur</div>
+<h1>Konsumsi acara,<br><em>racikan tetangga.</em></h1>
+<p>Temukan menu dari dapur warga Penggilingan dan hitung biayanya sesuai jumlah tamu serta anggaranmu.</p>
+<button class="primary orange" onclick="settings()"><i data-icon=calendar></i> Atur acara <i data-icon=arrow></i></button>
+</div></section>
+<main class=wrap id=menu>
+<div class=bar><h2 id=title>Jelajahi menu</h2><label class=search><i data-icon=search></i><input id=q type=search placeholder="Cari menu, dapur, atau RW" aria-label="Cari menu, dapur, atau RW"></label></div>
+<div class=bar id=filters><div id=cats></div><button id=fit onclick="toggleFit()"><i data-icon=filter></i> Sesuai acara</button></div>
+<div id=summary></div><div id=grid></div>
+<footer>Prototipe PorsiRukun · Seluruh menu, harga, dan dapur adalah simulasi. Gambar dibuat dengan AI.</footer>
+</main>
+<dialog aria-labelledby=heading></dialog><script src=app.js></script></html>
